@@ -1,6 +1,8 @@
-# tinyF Documentation
+# tinyF Documentation 
+### (Now Part of ORBIT development)
 
 tinyF is a tiny interpreted language. Its interpreter is a single Python file, `tinyf.py`.
+Why name it tinyF? Well because most popular programming languages uses a singular letter or symbol, so why not go with the flow. And for the "tiny" part well, because this programming language is small, and in all honestly not recommended for actual development. The interpreter is written in Python, and for sure the runtime will be verry slow in long complicated codes, especially calculations of complex math
 
 ## Contents
 
