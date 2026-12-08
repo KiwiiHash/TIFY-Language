@@ -1,10 +1,14 @@
-# tinyF Documentation 
-### (Now Part of ORBIT development)
+# tinyF Documentation
+### (Now Part of ORBIT Development)
 
-tinyF is a tiny interpreted language. Its interpreter is a single Python file, `tinyf.py`.
+**tinyF is finished.** The language is complete and will not receive any more updates. Development effort has moved on so that focus can go to another programming language called **ORBIT**. tinyF will remain available and stable as-is.
+
+In its final version, the interpreter has been **ported to Rust via AI**. The original first version, which was written in Python before the port, will be added to this repository soon.
+
+tinyF is a tiny interpreted language. This documentation describes the final version of the language.
 
 Why name it tinyF? 
-Well because most popular programming languages uses a singular letter or symbol, so why not go with the flow. And for the "tiny" part well, because this programming language is small, and in all honestly not recommended for actual development. The interpreter is written in Python before and ported to Rust later on using AI.
+Well because most popular programming languages uses a singular letter or symbol, so why not go with the flow. And for the "tiny" part well, because this programming language is small, and in all honestly not recommended for actual development. The first interpreter was written in Python and later ported to Rust using AI.
 
 ## Contents
 
@@ -24,7 +28,7 @@ Well because most popular programming languages uses a singular letter or symbol
 
 ## 1. Getting started
 
-You need Python 3.8 or later. No other packages are required.
+To run tinyF you need either the Rust interpreter (the final version) or Python 3.8 or later for the original Python interpreter.
 
 Save this as `hello.tify`:
 
@@ -32,7 +36,13 @@ Save this as `hello.tify`:
 show[12]("Hello, tinyF")
 ```
 
-Run it:
+Run it with the Rust interpreter:
+
+```
+tinyf hello.tify
+```
+
+Or with the original Python interpreter:
 
 ```
 python tinyf.py hello.tify
@@ -437,8 +447,8 @@ With nested loops, `loop(end)` and a false header condition end only the loop th
 - `example_conditional_loop.tify`: the header form, `loop(end)`, and nested loops.
 
 ```
-python tinyf.py example_infinite_loop.tify
-python tinyf.py example_conditional_loop.tify
+tinyf example_infinite_loop.tify
+tinyf example_conditional_loop.tify
 ```
 
 ## 9. How a program runs
@@ -498,6 +508,7 @@ Excellent
 
 ## 12. Known limitations
 
+- The language is **finished** and will not receive any more updates, as development focus has moved to ORBIT.
 - There are no functions.
 - A loop without a header condition and without a reachable `loop(end)` never stops by itself. Stop it with Ctrl+C.
 - Strings cannot be joined, and there is no statement that prints a string variable.
